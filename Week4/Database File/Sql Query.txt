@@ -1,0 +1,5 @@
+INSERT INTO [Username] (ID, Name) VALUES('3', 'Yasir');
+SELECT * FROM [Username];
+INSERT INTO [TestTable] ([First Name], [Last Name]) VALUES ('Haider', 'Ali')
+UPDATE [TestTable] SET [First Name] = 'Noman' WHERE [First Name] = 'Raveel'
+DELETE FROM [TestTable] WHERE [First Name] = 'Noman' AND [Last Name] = 'Tariq'
